@@ -14,6 +14,23 @@ This repo gives battle-tested, copy-paste-ready skills with clear setup and usag
 - `skills/github/` — repo automation, issue triage, PR helpers
 - `skills/automation/` — cron jobs, daily checks, quality gates
 
+## Current starter skills
+
+Parsing:
+- `parsing-stack-ubuntu`
+- `activepieces-automation-pipelines`
+- `umami-selfhost-analytics`
+
+GitHub/Dev:
+- `github-repo-launch`
+- `localstack-api-test-lab`
+
+Automation:
+- `automation-cron-watchdog`
+- `healthchecks-watchdog`
+- `changedetection-site-watch`
+- `awesome-skill-curation-pipeline`
+
 ## Quick start
 
 1. Clone this repo
